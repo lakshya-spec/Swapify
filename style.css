@@ -1,0 +1,58 @@
+* {
+    padding: 0;
+    margin:0;
+    background-color: #f2e9e4;
+}
+img{
+    width: 50px;
+    height: 50px;
+    background: transparent;
+    mix-blend-mode: normal;
+    background-color: #f2e9e4;
+}
+.Logo{
+    display: flex;
+    padding-top: 10px;
+    padding-left: 70px;
+    font-size: 20px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #22223b;
+}
+
+.Navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom:  1px solid #c9ada7;
+    
+    
+}
+.nav-section{
+    display: flex;
+    justify-content: space-between;
+    gap:25px;
+    color: #4a4e69;
+    
+}
+.login{
+    padding-right: 70px;
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+    color: #22223b;
+    
+}
+.btn{
+    cursor: pointer;
+    color: white;
+    background-color: #22223b;
+    border-radius: 1rem;
+    padding: 4px;
+    margin-bottom: 4px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
