@@ -4,8 +4,80 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <h1>Discover Students</h1>
+    <p>Browse student profile looking to learn new skills.</p>
+    <link rel="stylesheet" href="discover.css">
 </head>
 <body>
+    <input type="text" placeholder="Search Students or Skills."></input>
+    <button>Search</button>
+    <aside class="sidebar">
+        <h2>Filters</h2>
+        <label for="Domain">Domain:</label>
+        <select id="domain">
+            <option value="all">All</option>
+            <option value="Programming & Software development">Programming & Software development</option>
+            <option value="artificial intelligence & Machine Learning">Artificial Intelligence & Machine Learning</option>
+            <option value="Design Creativity">Design Creativity</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Communication & Languages">Communication & Languages</option>
+            <option value="Data Science & Analytics">Data Science & Analytics</option>
+            <option value="Business & Enterpreneurship">Business & Entrepreneurship</option>
+            <option value="Music & performing Activities">Music & performing Activities</option>
+            <option value="Academics & Education">Academics & Education</option>
+            <option value="Digital Marketing">Digital Marketing</option>
+            <option value="Finance & Management">Finance & Management</option>
+            <option value="Lifestyle & personal skills">Lifestyle & personal skills</option>
+        </select>
+        <label for="skill">Skill:</label>
+        <select id="skill">
+            <!--javascript-->
+        </select>
+        <label for="skill-level">Skill Level:</label>
+        <select id="skill-level">
+            <option value="all">All</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+        </select>
+        
+        <label for="preference">Learning Preference:</label>
+        <select id="preference">
+            <option value="Want to learn">Want to learn</option>
+            <option value="Can teach">Can teach</option>
+            <option value="Both(Teach & Learn)">Both(Teach & Learn)</option>
+        </select>
+
+        <label for="availability">Availability:</label>
+        <select id="availability">
+            <option value="all">All</option>
+            <option value="full-time">Full-time</option>
+            <option value="part-time">Part-time</option>
+            <option value="freelance">Freelance</option>
+        </select>
+
+        <button>Apply Filters</button>
+    </aside>
+    <main>
+        <section class="student-profiles">
+            <h2>Student Profiles</h2>
+            <article class="card">
+                <img src="photo.png" class="card-image" alt="Student Photo">
+                <div class="card-content">
+                <h3 class="card-title">Student Name</h3>
+                <p class="card-description">student description</p>
+                <p class="card-skills">Skills: skill1, skill2, skill3</p>
+                <p class="card-preference">Learning Preference: Want to learn</p>
+                </div>
+                </article>
+
+
+
+        </section>
+        
+    </main>
+
+
     
 </body>
 </html>
