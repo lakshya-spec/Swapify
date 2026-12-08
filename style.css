@@ -4,19 +4,21 @@
     background-color: #f2e9e4;
 }
 img{
-    width: 50px;
-    height: 50px;
+    width: 35px;
+    height:35px;
     background: transparent;
     mix-blend-mode: normal;
     background-color: #f2e9e4;
+    padding-bottom: 2px;
 }
 .Logo{
     display: flex;
     padding-top: 10px;
     padding-left: 70px;
-    font-size: 20px;
+    font-size: 15px;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     color: #22223b;
+    margin-bottom: 4px;
 }
 
 .Navbar{
@@ -33,26 +35,34 @@ img{
 }
 .nav-section{
     display: flex;
-    justify-content: space-between;
-    gap:25px;
+    gap:40px;
     color: #4a4e69;
+    font-family: Arial,
     
 }
 .login{
     padding-right: 70px;
     display: flex;
-    gap: 20px;
+    gap: 25px;
     cursor: pointer;
     color: #22223b;
-    
+    align-items: center;
+    font-size: 15px
 }
+#login{
+    display: flex;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
 .btn{
     cursor: pointer;
     color: white;
     background-color: #22223b;
-    border-radius: 1rem;
-    padding: 4px;
+    border-radius: 15px;
+    padding: 10px;
     margin-bottom: 4px;
     transition: background-color 0.2s ease, transform 0.1s ease;
+    font-weight: 400;
 }
 
