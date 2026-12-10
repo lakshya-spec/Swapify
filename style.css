@@ -16,7 +16,7 @@ img{
     padding-top: 10px;
     padding-left: 70px;
     font-size: 15px;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Plus Jakarta Sans', Inter;
     color: #22223b;
     margin-bottom: 4px;
 }
@@ -46,23 +46,102 @@ img{
     gap: 25px;
     cursor: pointer;
     color: #22223b;
-    align-items: center;
+    align-items: baseline;
     font-size: 15px
 }
 #login{
     display: flex;
     align-items: center;
-    margin-bottom: 4px;
+    margin-bottom: 3px;
+    font-weight: 200;
+
 }
 
 .btn{
     cursor: pointer;
     color: white;
     background-color: #22223b;
-    border-radius: 15px;
-    padding: 10px;
-    margin-bottom: 4px;
-    transition: background-color 0.2s ease, transform 0.1s ease;
-    font-weight: 400;
+    border-radius: 14px;
+    padding: 7px;
+    margin-bottom: 0px;
+    font-weight: 500;
 }
+.hero-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.texts{
+    margin-left: 70px;
+    margin-top: 100px;
+    width: 600px;
+    line-height: 1;
+    display: grid;
+    
+}
+#para1{
+    font-weight: 600;
+    color: #4a4e69;
+    margin-bottom: 25px;
+}
+.headingPara{
+    font-size: 40px; 
+}
+#para2{
+    color: #22223b;
+    
+}
+#para3{
+    color: #4a4e69;
+    margin-bottom: 25px;
+    
+}
+.text2{
+    font-size: 18px;
+    width: 400px;
+    line-height: 1.5;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color:#4a4e69;
+    font-family: Georgia;
+    margin-bottom: 25px;
+}
+.start{
+    display: flex;
+    margin-left: 0px;
+    align-items: center;
+    padding-left: 0px;
+    gap: 20px;
+    justify-items: flex-start;
+}
+.btn2{
+    cursor: pointer;
+    color: white;
+    background-color: #22223b;
+    border-radius: 1.2rem;
+    padding: 12px;
+    margin-bottom: 0px;
+    font-weight: 500;
+}
+#btn3{
+    letter-spacing: 1px;
+    line-height: 1;
+    color: #22223b;
+    cursor: pointer;
+    text-decoration: underline #c9ada7 2px;
+}
+.image-section{
+    padding: 40px;
+    width: 100%;
+    background-color: #22223b;
+    height: 650px;
+    border-radius: 1.2rem;
+}
+#image{
+    position: relative;
+    height: 550px;
+    width: 75%;
+    object-fit: cover;
+    border-radius: 1.2rem;
+    padding-top: 50px;
 
+}
