@@ -12,8 +12,8 @@
     <input type="text" placeholder="Search Students or Skills."></input>
     <button>Search</button>
     <aside class="sidebar">
-        <h2>Filters</h2>
-        <label for="Domain">Domain:</label>
+        <h2>Filters</h2> 
+        <label for="domain">Domain:</label>
         <select id="domain">
             <option value="all">All</option>
             <option value="Programming & Software development">Programming & Software development</option>
@@ -36,13 +36,8 @@
         <div class="domain" onclick="showskills('programming')"></div>
         
         <div id="programming" class="skills" ></div>
-        <select id="skill">   
-            <option value="java">Java</option>
-            <option value="Python">Python</option>
-            <option value="C++">C++</option>
-            <option value="Javascript">Javascript</option>
-            <option value="C">C</option>
-            <option value="HTML">HTML</option>
+        <select id="skill" disabled>   
+            <option value="">Select domain first</option>
             </select></div>
         </div>
             <!--javascript-->
