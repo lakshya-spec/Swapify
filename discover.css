@@ -20,3 +20,33 @@
     height : 100%;
     object-fit : cover;
 }
+.line{
+    appearance: centre;
+}
+.sidebar{
+    width:250px;
+    height:100vh;
+    background-color:#4a4e69;
+    position:fixed;
+    top:0;
+    left:0;
+    padding:20px;
+}
+.main-content{
+    margin-left:290px;
+    padding:20px;
+}
+.skills{
+    display:none;
+    padding:15px; 
+    background:#9a8c98;
+}
+.skills select{
+    Width:100px;
+    padding: 10px;
+    margin-top:10px;
+    cursor:pointer;
+    border:1px solid #9a8c98;
+    border-radius:5px;
+    font-size:15px;
+}

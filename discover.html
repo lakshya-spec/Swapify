@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <h1>Discover Students</h1>
-    <p>Browse student profile looking to learn new skills.</p>
+    <p class="line">Browse student profile looking to learn new skills.</p>
     <link rel="stylesheet" href="discover.css">
 </head>
 <body>
     <input type="text" placeholder="Search Students or Skills."></input>
     <button>Search</button>
     <aside class="sidebar">
-        <h2>Filters</h2>
-        <label for="Domain">Domain:</label>
+        <h2>Filters</h2> 
+        <label for="domain">Domain:</label>
         <select id="domain">
             <option value="all">All</option>
             <option value="Programming & Software development">Programming & Software development</option>
@@ -29,11 +29,20 @@
             <option value="Finance & Management">Finance & Management</option>
             <option value="Lifestyle & personal skills">Lifestyle & personal skills</option>
         </select>
-        <label for="skill">Skill:</label>
-        <select id="skill">
+       
+
+        <br><label for="skill">Skill:</label>
+        <div class="domain container"></div>
+        <div class="domain" onclick="showskills('programming')"></div>
+        
+        <div id="programming" class="skills" ></div>
+        <select id="skill" disabled>   
+            <option value="">Select domain first</option>
+            </select></div>
+        </div>
             <!--javascript-->
-        </select>
-        <label for="skill-level">Skill Level:</label>
+        </select >
+        <br><label for="skill-level">Skill Level:</label>
         <select id="skill-level">
             <option value="all">All</option>
             <option value="beginner">Beginner</option>
@@ -41,14 +50,14 @@
             <option value="advanced">Advanced</option>
         </select>
         
-        <label for="preference">Learning Preference:</label>
+        <br><label for="preference">Learning Preference:</label>
         <select id="preference">
             <option value="Want to learn">Want to learn</option>
             <option value="Can teach">Can teach</option>
             <option value="Both(Teach & Learn)">Both(Teach & Learn)</option>
         </select>
 
-        <label for="availability">Availability:</label>
+        <br><label for="availability">Availability:</label>
         <select id="availability">
             <option value="all">All</option>
             <option value="full-time">Full-time</option>
