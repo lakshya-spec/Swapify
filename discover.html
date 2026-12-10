@@ -29,11 +29,25 @@
             <option value="Finance & Management">Finance & Management</option>
             <option value="Lifestyle & personal skills">Lifestyle & personal skills</option>
         </select>
-        <label for="skill">Skill:</label>
-        <select id="skill">
+       
+
+        <br><label for="skill">Skill:</label>
+        <div class="domain container"></div>
+        <div class="domain" onclick="showskills('programming')"></div>
+        
+        <div id="programming" class="skills" ></div>
+        <select id="skill">   
+            <option value="java">Java</option>
+            <option value="Python">Python</option>
+            <option value="C++">C++</option>
+            <option value="Javascript">Javascript</option>
+            <option value="C">C</option>
+            <option value="HTML">HTML</option>
+            </select></div>
+        </div>
             <!--javascript-->
-        </select>
-        <label for="skill-level">Skill Level:</label>
+        </select >
+        <br><label for="skill-level">Skill Level:</label>
         <select id="skill-level">
             <option value="all">All</option>
             <option value="beginner">Beginner</option>
@@ -41,14 +55,14 @@
             <option value="advanced">Advanced</option>
         </select>
         
-        <label for="preference">Learning Preference:</label>
+        <br><label for="preference">Learning Preference:</label>
         <select id="preference">
             <option value="Want to learn">Want to learn</option>
             <option value="Can teach">Can teach</option>
             <option value="Both(Teach & Learn)">Both(Teach & Learn)</option>
         </select>
 
-        <label for="availability">Availability:</label>
+        <br><label for="availability">Availability:</label>
         <select id="availability">
             <option value="all">All</option>
             <option value="full-time">Full-time</option>
