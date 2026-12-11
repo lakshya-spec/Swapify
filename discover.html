@@ -4,89 +4,169 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <h1>Discover Students</h1>
-    <p class="line">Browse student profile looking to learn new skills.</p>
+    
     <link rel="stylesheet" href="discover.css">
 </head>
 <body>
-    <input type="text" placeholder="Search Students or Skills."></input>
-    <button>Search</button>
+    <div class="heading">
+    <h1>Discover Students</h1>
+    <p class="line">Find peers who teach what you want to learn,and learn what you can teach.</p>
+   
+    <input type="text" class="search" placeholder="Search Students or Skills." size="50"></input>
+    <button class="button">Search</button>
+    
+    </div>
+
+    <p class="p">8 Students found</p>
     <aside class="sidebar">
         <h2>Filters</h2> 
-        <label for="domain">Domain:</label>
-        <select id="domain">
-            <option value="all">All</option>
-            <option value="Programming & Software development">Programming & Software development</option>
-            <option value="artificial intelligence & Machine Learning">Artificial Intelligence & Machine Learning</option>
-            <option value="Design Creativity">Design Creativity</option>
-            <option value="Web Development">Web Development</option>
-            <option value="Communication & Languages">Communication & Languages</option>
-            <option value="Data Science & Analytics">Data Science & Analytics</option>
-            <option value="Business & Enterpreneurship">Business & Entrepreneurship</option>
-            <option value="Music & performing Activities">Music & performing Activities</option>
-            <option value="Academics & Education">Academics & Education</option>
-            <option value="Digital Marketing">Digital Marketing</option>
-            <option value="Finance & Management">Finance & Management</option>
-            <option value="Lifestyle & personal skills">Lifestyle & personal skills</option>
-        </select>
+        <div class="side-items">
+
+        <h3 >Domain:</h3>
+
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Programming & Software development">
+            <span>Programming & Software development</span>
+        </label>
+        
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Design Creativity">
+            <span>Design Creativity</span>
+        </label>
+
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Web Developmen">
+            <span>Web Developmen</span>
+        </label>
+
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Communication & Languages">
+            <span>Communication & Languages</span>
+        </label>
+
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Data Science & Analytics">
+            <span>Data Science & Analytics</span>
+        </label>
+
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Business & Enterpreneurship">
+            <span>Business & Enterpreneurship</span>
+        </label>
+
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Music & performing Activities">
+            <span>Music & performing Activities</span>
+        </label>
+
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Academics & Education">
+            <span>Academics & Education</span>
+        </label>
+
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Digital Marketing">
+            <span>Digital Marketing</span>
+        </label>
+
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Finance & Management">
+            <span>Finance & Management</span>
+        </label>
+
+        <label class="domain">
+            <input type="checkbox" name="main skill" value="Lifestyle & personal skills">
+            <span>Lifestyle & personal skills</span>
+        </label></div>
+            
        
+        <div class="side-items">
+            <h3>Skill:</h3>
 
-        <br><label for="skill">Skill:</label>
-        <div class="domain container"></div>
-        <div class="domain" onclick="showskills('programming')"></div>
-        
-        <div id="programming" class="skills" ></div>
-        <select id="skill" disabled>   
-            <option value="">Select domain first</option>
-            </select></div>
+            <label class="skill" >
+            <input type="checkbox" name="skill" value=""   >
+            <span>create by javascript</span>    
+            </label>
         </div>
-            <!--javascript-->
-        </select >
-        <br><label for="skill-level">Skill Level:</label>
-        <select id="skill-level">
-            <option value="all">All</option>
-            <option value="beginner">Beginner</option>
-            <option value="intermediate">Intermediate</option>
-            <option value="advanced">Advanced</option>
-        </select>
         
-        <br><label for="preference">Learning Preference:</label>
-        <select id="preference">
-            <option value="Want to learn">Want to learn</option>
-            <option value="Can teach">Can teach</option>
-            <option value="Both(Teach & Learn)">Both(Teach & Learn)</option>
-        </select>
+        <div class="side-items">
+            <h3>Skill Level:</h3>
+            
+            <label class="skill-level" >
+            <input type="radio" name="level" value="Beginner"   >
+            <span>Beginner</span>    
+            </label>
 
-        <br><label for="availability">Availability:</label>
-        <select id="availability">
-            <option value="all">All</option>
-            <option value="full-time">Full-time</option>
-            <option value="part-time">Part-time</option>
-            <option value="freelance">Freelance</option>
-        </select>
+            <label class="skill-level" >
+            <input type="radio" name="level" value="Intermediate"   >
+            <span>Intermediate</span>    
+            </label>
 
-        <button>Apply Filters</button>
+            <label class="skill-level" >
+            <input type="radio" name="level" value="Advanced"   >
+            <span>Advanced</span>    
+            </label>
+        </div>
+        
+        <div class="side-items">
+            <h3>Learning Preference:</h3>
+            
+            <label class="preference" >
+            <input type="radio" name="prefer" value="Want to learn"   >
+            <span>Want to learn</span>    
+            </label>
+
+            <label class="preference" >
+            <input type="radio" name="prefer" value="Can teach"   >
+            <span>Can teach</span>    
+            </label>
+
+            <label class="preference" >
+            <input type="radio" name="prefer" value="Both(Teach & Learn)"   >
+            <span>Both(Teach & Learn)</span>    
+            </label>
+        </div>
+        
+    <div class="side-items">
+        <label class="availability">
+        <input type="radio" name="available" value="Full-time">
+        <span>Full-time</span>
+        </label>
+
+        <label class="availability">
+        <input type="radio" name="available" value="Part-time">
+        <span>Part-time</span>
+        </label>
+
+        <label class="availability">
+        <input type="radio" name="available" value="Freelance">
+        <span>Freelance</span>
+        </label>
+    </div>
+
+    <button class="button">Apply Filters</button>
     </aside>
     <main>
         <section class="student-profiles">
-            <h2>Student Profiles</h2>
+            
+            <h2 class="profile">Student Profiles</h2>
+
+
             <article class="card">
+                <div class="match">96 % match</div>
                 <img src="photo.png" class="card-image" alt="Student Photo">
                 <div class="card-content">
-                <h3 class="card-title">Student Name</h3>
-                <p class="card-description">student description</p>
+                <h3 class="card-title">Kanak Sharma</h3>
+                <ul ><li>B.Tech</li> <li>CSE</li> <li>Year 2</li><li>Meerut</li></ul>
                 <p class="card-skills">Skills: skill1, skill2, skill3</p>
                 <p class="card-preference">Learning Preference: Want to learn</p>
                 </div>
                 </article>
-
-
-
         </section>
         
     </main>
 
 
-    
+  <script src="discover.js"></script>  
 </body>
 </html>

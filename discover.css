@@ -2,51 +2,99 @@
     gap : 20px;
     display: flex;
     justify-content: center;
-    padding : 20px;
+    padding : 40px 20px;
+    margin-left: 340px;
+    box-sizing: border-box;
 }
+
+.student-profiles h2{
+    text-align: center;
+    display: block;
+    width: 100%;
+}
+
+body{
+    background-color:#f2e9e4;
+}
+.heading{
+    margin-left: 300px;
+}
+.line{
+    color:#4a4e69;
+    appearance: centre;
+}
+.p{
+    color:#4a4e69;
+    margin-left: 300px;
+    
+}
+
+.search {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23777' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+
+    background-size: 16px;
+
+    background-position: 12px center;
+
+    padding-left: 38px;
+    border-radius: 5px;
+}
+.button{
+    border-radius:5px ;
+}
+
+
+
 .card {
     width : 300px;
     height : 300px;
     border-radius : 10px;
-    box-shadow : 0px 4px 8px #9a8c98(0, 0, 0, 0.1);
     overflow : hidden;
     transition : transform 0.3s ease-in-out;
-    background-color : #4a4e69;
+    background-color : #9a8c98;
     margin : 10px;
     padding : 20px;
+    box-sizing: border-box;
 }
 .card-image{
     width : 100%;
     height : 100%;
     object-fit : cover;
 }
-.line{
-    appearance: centre;
-}
 .sidebar{
     width:250px;
     height:100vh;
-    background-color:#4a4e69;
+    background-color:#c9ada7;
     position:fixed;
     top:0;
     left:0;
     padding:20px;
+    overflow: scroll;
+    
+    
+}
+.side-items{
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
 }
 .main-content{
     margin-left:290px;
     padding:20px;
 }
+ul{
+    display: inline-block;
+}
+
+.profile{
+    appearance: centre;
+}
 .skills{
+
     display:none;
     padding:15px; 
-    background:#9a8c98;
+    
 }
-.skills select{
-    Width:100px;
-    padding: 10px;
-    margin-top:10px;
-    cursor:pointer;
-    border:1px solid #9a8c98;
-    border-radius:5px;
-    font-size:15px;
-}
+
