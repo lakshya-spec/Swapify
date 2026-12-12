@@ -1,17 +1,24 @@
-.student-profiles {
-    gap : 20px;
+.student-profiles1 {
+    
     display: flex;
     justify-content: center;
-    padding : 40px 20px;
-    margin-left: 340px;
+    padding-left: 20px;
+    margin-left: 280px;
     box-sizing: border-box;
+    
+}
+.student-profiles2 {
+    
+    display: flex;
+    justify-content: center;
+    padding-left: 20px;
+    box-sizing: border-box;
+    
+}
+.all-student{
+    display: flex;
 }
 
-.student-profiles h2{
-    text-align: center;
-    display: block;
-    width: 100%;
-}
 
 body{
     background-color:#f2e9e4;
@@ -43,6 +50,11 @@ body{
 }
 .button{
     border-radius:5px ;
+    background-color: #c9ada7;
+    
+}
+#apply{
+    margin-bottom: 20px;
 }
 
 
@@ -54,14 +66,24 @@ body{
     overflow : hidden;
     transition : transform 0.3s ease-in-out;
     background-color : #9a8c98;
-    margin : 10px;
-    padding : 20px;
-    box-sizing: border-box;
+    padding : 10px;
+    
 }
 .card-image{
-    width : 100%;
-    height : 100%;
-    object-fit : cover;
+    width: 80px;
+    height: 80px;
+    padding: 10px;
+}
+.card-content{
+    display: flex;
+}
+.match{
+    border-radius: 25px;
+    background-color: #c9ada7;
+    height:20px;
+    width: 100px;
+    padding: 5px;
+    text-align: center;
 }
 .sidebar{
     width:250px;
@@ -73,23 +95,39 @@ body{
     padding:20px;
     overflow: scroll;
     
+}
+
+.ai-panel{
+    width:250px;
+    height:100vh;
+    background-color:#4a4e69;
+    position:fixed;
+    top:0;
+    right:0;
+    padding:10px;
+    overflow: scroll;
     
+    
+}
+.chat{
+    position:fixed;
+    bottom:0;
+    margin-bottom: 20px;
 }
 .side-items{
     margin-bottom: 20px;
     display: flex;
     flex-direction: column;
 }
-.main-content{
-    margin-left:290px;
-    padding:20px;
-}
+
 ul{
     display: inline-block;
 }
 
 .profile{
-    appearance: centre;
+    align-items: center;
+    margin-left: 500px;
+
 }
 .skills{
 
