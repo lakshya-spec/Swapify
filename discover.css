@@ -15,11 +15,33 @@
     box-sizing: border-box;
     
 }
-.all-student{
+.student-profiles3{
+    display: flex;
+    justify-content: center;
+    padding-left: 20px;
+    margin-left: 280px;
+    box-sizing: border-box;
+}
+.student-profiles4{
+    display: flex;
+    justify-content: center;
+    padding-left: 20px;
+    box-sizing: border-box;
+}
+.student1-2{
     display: flex;
 }
+.student3-4{
+    display:flex;
+    margin-top: 20px;
+}
+#stqualification{
+    font-size: 13px;
+}
 
-
+h1{
+    color: #22223b;
+}
 body{
     background-color:#f2e9e4;
 }
@@ -33,6 +55,7 @@ body{
 .p{
     color:#4a4e69;
     margin-left: 300px;
+   
     
 }
 
@@ -50,8 +73,14 @@ body{
 }
 .button{
     border-radius:5px ;
-    background-color: #c9ada7;
-    
+    background-color: #22223b;
+    color: #f2e9e4;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
+}
+#connectbtn{
+    margin-left: 20px;
+    height: 12px;
 }
 #apply{
     margin-bottom: 20px;
@@ -64,7 +93,7 @@ body{
     height : 300px;
     border-radius : 10px;
     overflow : hidden;
-    transition : transform 0.3s ease-in-out;
+    
     background-color : #9a8c98;
     padding : 10px;
     
@@ -76,7 +105,28 @@ body{
 }
 .card-content{
     display: flex;
+    text-align: left;
+    line-height: 2px;
+    
 }
+.avairabtn{
+    line-height: 1.8px;
+    font-size: 13px;
+}
+.name{
+    line-height: 12px;
+}
+.skills{
+    display: flex;
+    font-size: 13px;
+}
+#tl{
+    color: #22223b;
+}
+.prefer{
+    line-height: 2px;
+}
+
 .match{
     border-radius: 25px;
     background-color: #c9ada7;
@@ -84,6 +134,7 @@ body{
     width: 100px;
     padding: 5px;
     text-align: center;
+    justify-content: center;
 }
 .sidebar{
     width:250px;
@@ -105,7 +156,7 @@ body{
     top:0;
     right:0;
     padding:10px;
-    overflow: scroll;
+    
     
     
 }
@@ -120,19 +171,10 @@ body{
     flex-direction: column;
 }
 
-ul{
-    display: inline-block;
-}
-
 .profile{
     align-items: center;
     margin-left: 500px;
 
 }
-.skills{
 
-    display:none;
-    padding:15px; 
-    
-}
 
