@@ -2,6 +2,7 @@
     padding: 0;
     margin:0;
     background-color: #f2e9e4;
+    box-sizing: border-box;
 }
 img{
     width: 35px;
@@ -69,10 +70,11 @@ img{
 .hero-section{
     display: grid;
     grid-template-columns: 1fr 1fr;
+
 }
 .texts{
     margin-left: 70px;
-    margin-top: 100px;
+    margin-top: 45px;
     width: 600px;
     line-height: 1;
     display: grid;
@@ -88,7 +90,16 @@ img{
 }
 #para2{
     color: #22223b;
+    animation: 
+    typing 3s steps(13, end) forwards,
+    blink 0.75s step-end infinite;
     
+}
+
+/* Makes the cursor blink */
+@keyframes blink {
+  from, to { border-color: transparent; }
+  50% { border-color: orange; }
 }
 #para3{
     color: #4a4e69;
@@ -133,15 +144,37 @@ img{
     padding: 40px;
     width: 100%;
     background-color: #22223b;
-    height: 650px;
-    border-radius: 1.2rem;
+    height: 750px;
+    border-radius: 24px 0 0 24px;
+    border-right: none;
+    margin-right: 0;
+    box-sizing: border-box;
 }
 #image{
     position: relative;
-    height: 550px;
-    width: 75%;
+    height: 650px;
+    width: 85%;
     object-fit: cover;
     border-radius: 1.2rem;
     padding-top: 50px;
-
+}
+.line{
+    margin: 20px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 2px solid #c9ada7;
+}
+.numbers{
+    display: flex;
+    line-height: 1.2;
+    gap: 70px;
+}
+#nums{
+    line-height: 1.2;
+    color: #22223b;
+    font-size: 35px;
+}
+#num-text{
+    color: #4a4e69;
 }
