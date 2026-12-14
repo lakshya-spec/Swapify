@@ -1,2 +1,5 @@
-# Ignore all images/assests
-src/assets
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
