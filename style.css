@@ -90,16 +90,7 @@ img{
 }
 #para2{
     color: #22223b;
-    animation: 
-    typing 3s steps(13, end) forwards,
-    blink 0.75s step-end infinite;
     
-}
-
-/* Makes the cursor blink */
-@keyframes blink {
-  from, to { border-color: transparent; }
-  50% { border-color: orange; }
 }
 #para3{
     color: #4a4e69;
@@ -169,6 +160,7 @@ img{
     display: flex;
     line-height: 1.2;
     gap: 70px;
+    margin-bottom: 25px;
 }
 #nums{
     line-height: 1.2;
@@ -177,4 +169,18 @@ img{
 }
 #num-text{
     color: #4a4e69;
+}
+.categories{
+    display: flex;
+    width: 100%;
+    color: #4a4e69;
+    font-size: 1.2rem;
+    justify-content: space-evenly;
+    gap: 40px;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0%;
+    padding-right: 0%;
+    margin-top: 10px;
+    
 }
