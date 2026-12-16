@@ -1,10 +1,5 @@
 body{
-<<<<<<< HEAD
     background-color: #c9ada7;
-    
-=======
-    background-color: #000;
->>>>>>> fd8fe0d82b5344e9583966618a7192af4211fc5b
 }
 .heading{
     display: flex;
@@ -16,7 +11,7 @@ svg{
 }
 
 .profilebox{
-    width: 900px;#c9ada7
+    width: 900px;
     height: 320px;
     background-color: #f2e9e4;
     border-radius: 10px;
@@ -189,20 +184,18 @@ h2{
 .tabs{
     margin-left: 320px;
     margin-top: 15px;
-    width: 410px;
+    width: 248px;
     height: 40px;
     border-radius: 12px;
-
     background-color: #f2e9e4;
     
 }
 .tab-btn {
-    width: 134px;
+    width: 80px;
     height: 40px;
   background-color: #f2e9e4;
   color: #555;
   border: none;
-  
   border-radius: 12px;
   cursor: pointer;
   
@@ -211,7 +204,71 @@ h2{
 .tab-btn:active{
   background-color: #22223b;
   color:#f2e9e4 ;
-  
+}
+.overviewbox{
+    height: 400px;
+    width: 400px;
+    background-color: #f2e9e4 ;
+    margin-left: 320px;
+    border-radius: 15px;
+   
+}
+.time{
+    display: flex;
+    padding-left: 20px;
+    padding-top: 8px;
+    margin-top: 15px;
+    bottom: 0;
+
+}
+#date{
+    padding-left: 190px;
+}
+.sheading{
+    display: flex;
+    gap: 10px;
+    
+    
+}
+.s2circle{
+    height: 10px;
+    width:10px;
+    margin-top: 26px;
+    margin-left: 20px;
+    background-color: #22223b;
+    border-radius: 50%;
+    bottom: 0;
+    
+}
+.swapmeasure{
+    width: 370px;
+    height: 8px;
+    place-items: center;
+    background: hsla(240, 27%, 18%, 1);
+    background: hsla(240, 27%, 18%, 1);
+    background: linear-gradient(90deg, hsla(240, 27%, 18%, 1) 10%, hsla(309, 6%, 58%, 1) 100%);
+    margin-left: 20px;
+    border-radius: 50px;
+}
+.topskill{
+    height:40px;
+    width:180px;
+    background-color:#c9ada7; 
+    border-radius: 12px;   
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+    padding-top: 3px;
+   
+}
+.topskill p,h3{
+    margin: 0;
 }
 
-    
+.bothbutton{
+    display: flex;
+    gap:13px;
+    margin-left: 15px; 
+}
+
