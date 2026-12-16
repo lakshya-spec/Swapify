@@ -1,9 +1,6 @@
 body{
     background-color: #c9ada7;
-<<<<<<< HEAD
-=======
-    
->>>>>>> b5e6c9acb51cff174ee477e1dcd6bbcec43af308
+
 }
 .heading{
     display: flex;
@@ -228,6 +225,18 @@ h2{
 #date{
     padding-left: 190px;
 }
+#no1{
+    padding-left: 200px;
+}
+#no2{
+    padding-left: 218px;
+}
+#no3{
+    padding-left: 212px;
+}
+#no4{
+    padding-left: 239px;
+}
 .sheading{
     display: flex;
     gap: 10px;
@@ -264,6 +273,7 @@ h2{
     text-align: center;
     font-size: 14px;
     padding-top: 3px;
+    font-family: 'Times New Roman', Times, serif;
    
 }
 .topskill p,h3{
