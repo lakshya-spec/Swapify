@@ -4,6 +4,14 @@
     background-color: #f2e9e4;
     box-sizing: border-box;
 }
+header{
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    top: 0;
+    left: 0;
+
+}
 img{
     width: 35px;
     height:35px;
@@ -70,6 +78,7 @@ img{
 .hero-section{
     display: grid;
     grid-template-columns: 1fr 1fr;
+    padding-top: 70px;
 
 }
 .texts{
@@ -182,12 +191,13 @@ img{
     padding-left: 0%;
     padding-right: 0%;
     margin-top: 10px;
-    margin-bottom: 100px;
+    margin-bottom: 300px;
     
 }
 .working{
     margin-left: 70px;
     margin-top: 70px;
+    margin-bottom: 300px;
 }
 #sec1{
     font-weight: 600;
@@ -217,7 +227,6 @@ img{
     font-size: 20px;
     margin-left: 40px;
     line-height: 1.2;
-    
 }
 .steps{
     display: flex;
@@ -257,5 +266,60 @@ img{
 #step-discription{
     font-weight: 300;
     line-height: 1.5;
+    color: #4a4e69;
+}
+#image-2{
+    height: 600px;
+    width: 500px;
+    object-fit: cover;
+    border-radius: 1.2rem;
+    margin-left: 75px;
+}
+.story{
+    display: flex;
+    gap: 100px;
+}
+.story-text{
+    width: 750px;
+}
+.stories{
+    font-size: 50px;
+    line-height: 1;
+    font-weight: 550;
+    color: #22223b;
+    margin-bottom: 30px;
+}
+h4{
+    padding-top: 100px;
+    margin-bottom: 25px;
+    color: #4a4e69;
+}
+.name-section{
+    display: flex;
+    gap: 15px;
+    
+}
+.name-logo{
+    height: 50px;
+    width: 50px;
+    background-color: #22223b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+#name{
+    background-color: #22223b;
+    color: white;
+}
+.name-discrp{
+    padding-top: 5px;
+    gap: 3px;
+}
+#n1{
+    color: #22223b;
+    font-weight: 550;
+}
+#n-discrip{
     color: #4a4e69;
 }
