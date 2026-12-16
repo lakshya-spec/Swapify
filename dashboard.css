@@ -1,10 +1,6 @@
 body{
-<<<<<<< HEAD
     background-color: #c9ada7;
     
-=======
-    background-color: #000;
->>>>>>> fd8fe0d82b5344e9583966618a7192af4211fc5b
 }
 .heading{
     display: flex;
@@ -16,7 +12,7 @@ svg{
 }
 
 .profilebox{
-    width: 900px;#c9ada7
+    width: 900px;
     height: 320px;
     background-color: #f2e9e4;
     border-radius: 10px;
