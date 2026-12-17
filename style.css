@@ -278,6 +278,7 @@ img{
 .story{
     display: flex;
     gap: 100px;
+    margin-bottom: 200px;
 }
 .story-text{
     width: 750px;
@@ -315,6 +316,7 @@ h4{
 .name-discrp{
     padding-top: 5px;
     gap: 3px;
+    margin-bottom: 25px;
 }
 #n1{
     color: #22223b;
@@ -322,4 +324,37 @@ h4{
 }
 #n-discrip{
     color: #4a4e69;
+}
+.swipes{
+    display: flex;
+}
+#btn-swipe{
+    height: 40px;
+    width: 40px;
+    border: 2px solid #22223b;
+    border-radius: 50%;
+    color: #22223b;
+    margin-right: 8px;
+}
+button i{
+    background: transparent;
+    color: inherit;
+}
+#btn-swipe:hover{
+    background-color: #22223b;
+}
+#btn-swipe:hover i{
+    color:#f2e9e4;
+}
+.active-swipe{
+    display: flex;
+    gap:8px;
+    padding-top: 17px;
+    padding-left: 14px;
+}
+#swipe-line{
+    border-radius: 50%;
+    height: 10px;
+    width: 10px;
+    background-color: #c9ada7;
 }
