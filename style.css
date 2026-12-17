@@ -358,3 +358,7 @@ button i{
     width: 10px;
     background-color: #c9ada7;
 }
+.last-box{
+    margin-left: 80px;
+    display: flex;
+}
