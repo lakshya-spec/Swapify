@@ -358,7 +358,19 @@ button i{
     width: 10px;
     background-color: #c9ada7;
 }
-.last-box{
+#Box{
+    background-color: #c9ada7;
     margin-left: 80px;
     display: flex;
+    gap:50px;
+    height: 200px;
+    width: 85%;
+}
+.box-button{
+    align-items: center;
+    justify-content: center;
+    background-color: #c9ada7;
+}
+.box-text{
+    background-color: #c9ada7;
 }
