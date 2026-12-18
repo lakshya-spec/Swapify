@@ -358,19 +358,48 @@ button i{
     width: 10px;
     background-color: #c9ada7;
 }
+
 #Box{
-    background-color: #c9ada7;
-    margin-left: 80px;
     display: flex;
-    gap:50px;
-    height: 200px;
-    width: 85%;
-}
-.box-button{
+    justify-content: space-between;
     align-items: center;
-    justify-content: center;
+    width: 1300px;
+    margin-left: 80px;
+    background-color: #c9ada7;
+    height: 300px;
+    border-radius: 1.2rem;
+    padding: 50px;
+}
+.box-text h1{
+    background-color: #c9ada7;
+    font-size: 60px;
+    width: 650px;
+    font-weight: 600;
+    color: #22223b;
+    margin-bottom: 10px;
+}
+.box-text p{
+    background-color: #c9ada7;
+    width: 600px;
+    font-weight: 700;
+    font-size: 20px;
+    color: #4a4e69;
+}
+.box-text {
     background-color: #c9ada7;
 }
-.box-text{
+.box-button p{
     background-color: #c9ada7;
+}
+.box-button button{
+    background-color: #22223b;
+    color: white;
+    height: 60px;
+    width: 120%;
+    padding: 5px;
+    border-radius: 1.3rem;
+}
+.box-button {
+    background-color: #c9ada7;
+    padding-right: 150px;
 }
