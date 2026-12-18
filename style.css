@@ -191,13 +191,13 @@ img{
     padding-left: 0%;
     padding-right: 0%;
     margin-top: 10px;
-    margin-bottom: 300px;
+    margin-bottom: 200px;
     
 }
 .working{
     margin-left: 70px;
     margin-top: 70px;
-    margin-bottom: 300px;
+    margin-bottom: 150px;
 }
 #sec1{
     font-weight: 600;
@@ -278,7 +278,7 @@ img{
 .story{
     display: flex;
     gap: 100px;
-    margin-bottom: 200px;
+    margin-bottom: 100px;
 }
 .story-text{
     width: 750px;
@@ -421,8 +421,59 @@ button i{
 }
 footer{
     display: flex;
-    height: max-content;
+    height: 250px;
     width: 100%;
     background-color: #22223b;
+    gap: 150px;
     
+}
+.foot-des{
+    background-color: #22223b;
+    color: white;
+    margin-left: 120px;
+    margin-top: 60px;
+}
+.foot-des img{
+    background-color: #22223b;
+    height: 60px;
+    width: 160px;
+}
+.foot-des p{
+    background-color: #22223b;
+    width: 450px;
+    font-size: 15px;
+    margin-left: 20px;
+}
+.foot-product {
+    background-color: #22223b;
+    color: white;
+    margin-top: 60px;
+    
+}
+.foot-product p{
+    background-color: #22223b;
+    margin-bottom: 10px;
+}
+.foot-company {
+    background-color: #22223b;
+    color: white;
+    margin-top: 60px;
+}
+.foot-company p{
+    background-color: #22223b;
+    margin-bottom: 10px;
+}
+.foot-help {
+    background-color: #22223b;
+    color: white;
+    margin-top: 60px;
+}
+.foot-help p{
+    background-color: #22223b;
+    margin-bottom: 10px;
+}
+#heading{
+    color:#c2c6dc;
+    font-weight: 700;
+    font-size: small;
 }
