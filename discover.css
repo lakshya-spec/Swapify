@@ -30,13 +30,14 @@
 }
 .student1-2{
     display: flex;
+    
 }
 .student3-4{
     display:flex;
     margin-top: 20px;
 }
 #stqualification{
-    font-size: 13px;
+    font-size: 11px;
 }
 
 h1{
@@ -44,6 +45,8 @@ h1{
 }
 body{
     background-color:#f2e9e4;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 13px;
 }
 .heading{
     margin-left: 300px;
@@ -55,8 +58,12 @@ body{
 .p{
     color:#4a4e69;
     margin-left: 300px;
-   
-    
+}
+.ai-heading{
+    color: #f2e9e4;
+}
+.ai-line{
+    color: #c9ada7;
 }
 
 .search {
@@ -75,12 +82,12 @@ body{
     border-radius:5px ;
     background-color: #22223b;
     color: #f2e9e4;
-   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
    
 }
-#connectbtn{
+#Connectbtn{
     margin-left: 20px;
-    height: 12px;
+    height: 30px;
 }
 #apply{
     margin-bottom: 20px;
@@ -156,9 +163,6 @@ body{
     top:0;
     right:0;
     padding:10px;
-    
-    
-    
 }
 .chat{
     position:fixed;
@@ -174,7 +178,35 @@ body{
 .profile{
     align-items: center;
     margin-left: 500px;
-
 }
 
+#st-skills{
+    height:25px;
+    width:90px;
+    background-color: #22223b;
+    color:#f2e9e4;
+    border-radius: 12px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top:5px;
+}
+.card-skills{
+    display: flex;
+    gap:5px;
+}
+#skillhead{
+    color: #4a4e69;
+    margin: 11px;
+}
 
+.Rated p{
+    margin: 0;
+    padding: 0;
+    font-size: 11px;
+    
+}
+.card-bottom{
+    display: flex;
+    gap:100px
+}
