@@ -90,9 +90,11 @@ svg{
     margin-left: 120px;
     font-size: 13px;
     margin-bottom: 0;
+    margin-top: 12px;
 }
 .level{
     display: flex;
+    
 }
 
 .xp{
@@ -131,7 +133,7 @@ svg{
     margin-left: 85px;
     background-color: #22223b;
     border-radius: 50%;
-    bottom: 0;
+    
 }
 #points{
     color: gray;
@@ -207,7 +209,7 @@ h2{
   color:#f2e9e4 ;
 }
 .overviewbox{
-    height: 400px;
+    height: 330px;
     width: 400px;
     background-color: #f2e9e4 ;
     margin-left: 320px;
@@ -224,6 +226,8 @@ h2{
 }
 #date{
     padding-left: 190px;
+    margin-top: 12px;
+    margin-bottom: 20px;
 }
 #no1{
     padding-left: 200px;
@@ -240,18 +244,14 @@ h2{
 .sheading{
     display: flex;
     gap: 10px;
-    
+    margin-left: 20px;
     
 }
 .s2circle{
     height: 10px;
     width:10px;
-    margin-top: 26px;
-    margin-left: 20px;
     background-color: #22223b;
     border-radius: 50%;
-    bottom: 0;
-    
 }
 .swapmeasure{
     width: 370px;
@@ -262,6 +262,9 @@ h2{
     background: linear-gradient(90deg, hsla(240, 27%, 18%, 1) 10%, hsla(309, 6%, 58%, 1) 100%);
     margin-left: 20px;
     border-radius: 50px;
+}
+#progress{
+    margin-bottom: 25px;
 }
 .topskill{
     height:40px;
@@ -286,25 +289,45 @@ h2{
     margin-left: 15px; 
 }
 .requestbox{
-    height:250px;
+    height:280px;
     width:850px;
     background-color:#f2e9e4;
-    margin-top: 30px;
+    margin-top: 50px;
     border-radius: 15px;
     padding-left:30px ;
     padding-top: 20px;
 }
 .req1{
-    height:60px;
+    height:65px;
     width:830px;
     background-color:#c9ada7;
     display: flex;
     gap:12px;
     border-radius: 15px;
+    margin-bottom: 12px;
+}
+.req2{
+    height:65px;
+    width:830px;
+    background-color:#c9ada7;
+    display: flex;
+    gap:12px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+}
+.req3{
+    height:65px;
+    width:830px;
+    background-color:#c9ada7;
+    display: flex;
+    gap:12px;
+    border-radius: 15px;
+    margin-bottom: 12px;
 }
 .reqhead{
     display: flex;
     gap: 600px;
+    padding-bottom: 20px;
 }
 .namelogo{
     height: 40px;
@@ -322,7 +345,7 @@ h2{
 .name-offer{
     display: flex;
     flex-direction: column;
-    padding-top: 17px;
+    padding-top: 14px;
 }
 .name-offer, h5 ,p{
     margin: 0;
@@ -345,9 +368,18 @@ h2{
     color: dimgray;
     border-radius:10px;
 }
-.accdecbtn{
+.accdecbtn1{
     margin-left: 300px;
     margin-top: 15px;
-
 }
+.accdecbtn3{
+    margin-left: 255px;
+    margin-top: 15px;
+}
+.accdecbtn2{
+    margin-left: 275px;
+    margin-top: 15px;
+}
+
+
 
