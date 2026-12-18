@@ -267,7 +267,7 @@ h2{
     height:40px;
     width:180px;
     background-color:#c9ada7; 
-    border-radius: 12px;   
+    border-radius: 15px;   
     justify-content: center;
     align-items: center;
     text-align: center;
@@ -284,5 +284,70 @@ h2{
     display: flex;
     gap:13px;
     margin-left: 15px; 
+}
+.requestbox{
+    height:250px;
+    width:850px;
+    background-color:#f2e9e4;
+    margin-top: 30px;
+    border-radius: 15px;
+    padding-left:30px ;
+    padding-top: 20px;
+}
+.req1{
+    height:60px;
+    width:830px;
+    background-color:#c9ada7;
+    display: flex;
+    gap:12px;
+    border-radius: 15px;
+}
+.reqhead{
+    display: flex;
+    gap: 600px;
+}
+.namelogo{
+    height: 40px;
+    width:40px;
+    background-color: #22223b;
+    border-radius: 50%;
+    margin-top: 10px;
+    margin-left: 7px;
+    color: #f2e9e4;   
+}
+.namelogo p{
+    margin-top: 12px;
+    margin-left: 10px;
+}
+.name-offer{
+    display: flex;
+    flex-direction: column;
+    padding-top: 17px;
+}
+.name-offer, h5 ,p{
+    margin: 0;
+    gap:7px;
+}
+.name-offer p{
+    font-size: 13px;
+}
+#acceptbtn{
+    background-color: #22223b;
+    height:30px;
+    width:100px;
+    color:#f2e9e4;
+    border-radius:10px;
+}
+#declinebtn{
+    background-color: #f2e9e4;
+    height:30px;
+    width:100px;
+    color: dimgray;
+    border-radius:10px;
+}
+.accdecbtn{
+    margin-left: 300px;
+    margin-top: 15px;
+
 }
 
