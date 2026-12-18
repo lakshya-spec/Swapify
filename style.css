@@ -367,7 +367,7 @@ button i{
     margin-left: 80px;
     background-color: #c9ada7;
     height: 300px;
-    border-radius: 1.2rem;
+    border-radius: 1.5rem;
     padding: 50px;
 }
 .box-text h1{
@@ -390,6 +390,14 @@ button i{
 }
 .box-button p{
     background-color: #c9ada7;
+    padding-left: 10px;
+    font-size: 20px;
+    letter-spacing: 0.9;
+    font-weight: 500;
+    color: #22223b;
+    margin-left: 18px;
+    margin-right: 10px;
+    text-align: center;
 }
 .box-button button{
     background-color: #22223b;
@@ -398,8 +406,15 @@ button i{
     width: 120%;
     padding: 5px;
     border-radius: 1.3rem;
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 12px;
 }
 .box-button {
     background-color: #c9ada7;
     padding-right: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
