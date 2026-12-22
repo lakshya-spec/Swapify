@@ -1,5 +1,4 @@
 .student-profiles1 {
-    
     display: flex;
     justify-content: center;
     padding-left: 20px;
@@ -182,14 +181,30 @@ body{
 
 #st-skills{
     height:25px;
-    width:90px;
+    width:140px;
     background-color: #22223b;
     color:#f2e9e4;
-    border-radius: 12px;
+    border-radius: 10px;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding-top:5px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 13px;
+}
+#st-wants{
+    height:25px;
+    width:90px;
+    background-color: #f2e9e4;
+    color:#22223b;
+    border-radius: 10px;
+    border: 2px solid #22223b;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top:5px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 13px;
 }
 .card-skills{
     display: flex;
