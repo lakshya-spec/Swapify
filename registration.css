@@ -1,0 +1,40 @@
+.exit{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #22223b;
+    margin-right: 70px;
+    gap: 10px;
+}
+.Joining{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    margin-top: 150px;
+    gap: 15px;
+    margin-bottom: 90px;
+
+}
+.Joining h1{
+    color: #22223b;
+    font-size: 65px;
+}
+.Joining p{
+    font-size: 25px;
+    color: #4a4e69;
+}
+.form form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.form input{
+    height: 40px;
+    width: 500px;
+    border-radius: 0.7rem ;
+}
+.form p{
+    color: #4a4e69;
+    font-size: 18px;
+}
